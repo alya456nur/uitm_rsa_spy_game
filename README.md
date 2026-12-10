@@ -17,7 +17,7 @@ Players act as an undercover UiTM secret agent encrypting and decrypting classif
 
 ---
 
-## Cryptographic Specifications (Lab 6)
+## Cryptographic Specifications
 
 * **Public Modulus ($n$):** `1964556481`
 * **Prime Factors ($p 	imes q$):** $p = 34583$, $q = 56807$
