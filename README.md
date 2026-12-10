@@ -1,6 +1,6 @@
-# UiTM RSA Spy Operations — Lab 6: Public Key Cryptography
+# UiTM RSA Spy Operations
 
-An interactive Python GUI espionage game built for **Universiti Teknologi MARA (UiTM) — Cryptography Algorithm (Lab 6: Public Key)**.
+An interactive Python GUI espionage game.
 
 Players act as an undercover UiTM secret agent encrypting and decrypting classified messages in **4-letter blocks** using **2-digit ASCII numerical encoding** (`A = 65` to `Z = 90`) and **RSA modular exponentiation**.
 
@@ -25,7 +25,8 @@ Players act as an undercover UiTM secret agent encrypting and decrypting classif
 * **Public Exponent ($e$):** `456899`
 * **Private Exponent ($d$):** `1250832567` (satisfies $e \cdot d \equiv 1 \pmod{\phi(n)}$)
 * **Block Encoding Rule:**
-  1. Remove all spaces (e.g., `"I AM AN UNDERCOVER SPY AT UITM"` $ightarrow$ `"IAMANUNDERCOVERSPYATUITM"`).
+  1. Remove all spaces (e.g., `"I AM AN UNDERCOVER SPY AT UITM"` $
+ightarrow$ `"IAMANUNDERCOVERSPYATUITM"`).
   2. Split into blocks of **4 uppercase letters** (24 characters = 6 blocks).
   3. Convert each letter to its 2-digit ASCII decimal value (`A=65` ... `Z=90`) to form an 8-digit integer $M < n$.
   4. Encrypt via $C = M^e mod n$ and decrypt via $M = C^d mod n$.
