@@ -19,17 +19,16 @@ Players act as an undercover UiTM secret agent encrypting and decrypting classif
 
 ## Cryptographic Specifications
 
-* **Public Modulus ($n$):** `1964556481`
-* **Prime Factors ($p 	imes q$):** $p = 34583$, $q = 56807$
-* **Euler's Totient ($\phi(n)$):** $(34583 - 1)(56807 - 1) = 1964465092$
-* **Public Exponent ($e$):** `456899`
-* **Private Exponent ($d$):** `1250832567` (satisfies $e \cdot d \equiv 1 \pmod{\phi(n)}$)
-* **Block Encoding Rule:**
-  1. Remove all spaces (e.g., `"I AM AN UNDERCOVER SPY AT UITM"` $
-ightarrow$ `"IAMANUNDERCOVERSPYATUITM"`).
+- **Public Modulus ($n$):** `1964556481`
+- **Prime Factors ($p \times q$):** $p = 34583$, $q = 56807$
+- **Euler's Totient ($\phi(n)$):** $(34583 - 1)(56807 - 1) = 1964465092$
+- **Public Exponent ($e$):** `456899`
+- **Private Exponent ($d$):** `1250832567` (satisfies $e \cdot d \equiv 1 \pmod{\phi(n)}$)
+- **Block Encoding Rule:**
+  1. Remove all spaces (e.g., `"I AM AN UNDERCOVER SPY AT UITM"` $\rightarrow$ `"IAMANUNDERCOVERSPYATUITM"`).
   2. Split into blocks of **4 uppercase letters** (24 characters = 6 blocks).
   3. Convert each letter to its 2-digit ASCII decimal value (`A=65` ... `Z=90`) to form an 8-digit integer $M < n$.
-  4. Encrypt via $C = M^e mod n$ and decrypt via $M = C^d mod n$.
+  4. Encrypt via $C = M^e \bmod n$ and decrypt via $M = C^d \bmod n$.
 
 ### Core Mission Reference Table (`"I AM AN UNDERCOVER SPY AT UITM"`)
 
